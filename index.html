@@ -59,7 +59,9 @@
     .stores a { display: inline-flex; align-items: center; transition: transform .12s ease; position: relative; }
     .stores a:hover { transform: translateY(-2px); }
     .stores img { display: block; }
-    .store-apple img, .store-google img { height: 44px; width: auto; }
+    /* L'image Google inclut une marge : agrandie pour égaler visuellement le badge Apple */
+    .store-apple img { height: 44px; width: auto; }
+    .store-google img { height: 57px; width: auto; }
 
     .legal { margin-top: 30px; }
     .legal a { color: var(--muted); font-size: 14px; text-decoration: none; border-bottom: 1px solid var(--border); padding-bottom: 2px; }
@@ -119,7 +121,7 @@
 
     <div class="stores">
       <a class="store-apple" href="https://apps.apple.com/app/id6782108447" aria-label="Télécharger sur l'App Store">
-        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+        <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/fr-fr"
              alt="Télécharger dans l'App Store">
       </a>
       <a class="store-google" href="https://play.google.com/store/apps/details?id=app.gamoria" aria-label="Disponible sur Google Play">
