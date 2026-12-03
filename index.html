@@ -59,16 +59,7 @@
     .stores a { display: inline-flex; align-items: center; transition: transform .12s ease; position: relative; }
     .stores a:hover { transform: translateY(-2px); }
     .stores img { display: block; }
-    /* Hauteurs standard des deux marques : le badge Google inclut son cadre/padding,
-       il est donc plus haut pour que les deux logos apparaissent visuellement alignés. */
-    .store-apple img { height: 40px; width: auto; }
-    .store-google img { height: 60px; width: auto; }
-    .badge-new {
-      position: absolute; top: -4px; right: -4px;
-      background: var(--accent2); color: #fff; font-size: 10px; font-weight: 800;
-      padding: 2px 7px; border-radius: 999px; letter-spacing: .4px; text-transform: uppercase;
-      box-shadow: 0 2px 8px rgba(0,0,0,.25);
-    }
+    .store-apple img, .store-google img { height: 44px; width: auto; }
 
     .legal { margin-top: 30px; }
     .legal a { color: var(--muted); font-size: 14px; text-decoration: none; border-bottom: 1px solid var(--border); padding-bottom: 2px; }
@@ -134,7 +125,6 @@
       <a class="store-google" href="https://play.google.com/store/apps/details?id=app.gamoria" aria-label="Disponible sur Google Play">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/fr_badge_web_generic.png"
              alt="Disponible sur Google Play">
-        <span class="badge-new">Nouveau</span>
       </a>
     </div>
 
